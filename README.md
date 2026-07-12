@@ -1,124 +1,155 @@
 # 📊 Telco Customer Churn Analysis
-# Overview
 
-#This project analyzes customer churn within a telecommunications company using Power BI, Power Query, and DAX. The objective is to identify the factors contributing to customer churn, uncover actionable business insights, and provide recommendations that support customer retention and business decision-making.
+## 📌 Project Overview
 
-This project was completed as part of the Week 5 Business Analytics Case Study during the AnalystLab Africa Data Analytics Internship Program.
+This project analyzes customer churn in a telecommunications company using **Power BI**, **Power Query**, and **DAX**. The objective is to identify the key factors influencing customer churn, uncover actionable business insights, and provide data-driven recommendations to improve customer retention.
 
-# Business Problem
+This project was completed as part of the **Week 5 Business Analytics Case Study** during the **AnalystLab Africa Data Analytics Internship Program**.
 
-Customer churn is a significant challenge for telecommunication companies because retaining existing customers is generally more cost-effective than acquiring new ones.
+---
 
-# This project aims to answer the following business questions:
+## 🎯 Business Problem
 
-Why are customers leaving the company?
-Which customer groups are most likely to churn?
-Which factors contribute most to customer churn?
-What strategies can reduce customer churn?
-Dataset Information
+Customer churn is a major challenge for telecommunication companies because retaining existing customers is more cost-effective than acquiring new ones. Understanding why customers leave enables businesses to improve customer satisfaction, strengthen retention strategies, and increase long-term profitability.
 
-# Dataset: Telco Customer Churn Dataset
+This project answers the following business questions:
 
-# Source: Kaggle (IBM Sample Dataset)
+- Why are customers leaving the company?
+- Which customer segments are most likely to churn?
+- What factors contribute most to customer churn?
+- What strategies can reduce customer churn?
 
-# Records: 7,043 customers
+---
 
-# Columns: 21 variables
+## 📂 Dataset Information
 
-The dataset contains customer demographic information, subscription details, billing information, service usage, contract information, payment methods, and churn status.
+- **Dataset:** Telco Customer Churn Dataset
+- **Source:** IBM Sample Dataset (Kaggle)
+- **Total Records:** 7,043 Customers
+- **Total Features:** 21 Columns
 
-Tools & Technologies
-Microsoft Power BI
-Power Query
-DAX (Data Analysis Expressions)
-Microsoft PowerPoint
-Microsoft Word
-Data Cleaning
+The dataset includes customer demographics, subscription details, billing information, contract type, internet services, payment methods, tenure, monthly charges, and customer churn status.
 
-#The dataset was cleaned using Power Query by:
+---
 
-Verifying data types
-Assessing missing values
-Replacing the missing value in the Total Charges column
-Checking for duplicate records
-Converting the Senior Citizen column from 0/1 to No/Yes
-Preparing the dataset for analysis
-Exploratory Data Analysis (EDA)
+## 🛠️ Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- Microsoft Excel
+- Microsoft PowerPoint
+- Microsoft Word
+
+---
+
+## 🧹 Data Cleaning
+
+Data cleaning was performed using **Power Query** to ensure data quality before analysis.
+
+The following steps were completed:
+
+- Verified data types
+- Checked for missing values
+- Replaced the missing value in the **Total Charges** column
+- Checked for duplicate records
+- Converted **Senior Citizen** values from **0/1** to **No/Yes**
+- Prepared the dataset for analysis
+
+---
+
+## 📈 Exploratory Data Analysis (EDA)
 
 The exploratory analysis focused on identifying customer churn patterns using interactive visualizations.
 
-Key areas explored include:
+The analysis explored:
 
-Customer Churn Distribution
-Contract Type
-Internet Service
-Payment Method
-Senior Citizen Status
-Gender
-Executive Dashboard
+- Customer Churn Distribution
+- Contract Type
+- Internet Service
+- Payment Method
+- Senior Citizen Status
+- Gender
 
-The interactive dashboard presents key business metrics and insights, including:
+---
 
-Total Customers
-Churn Customers
-Retained Customers
-Churn Rate
-Average Monthly Charges
-Average Customer Tenure
+## 📊 Executive Dashboard
 
-It also provides interactive filtering by:
+The interactive Power BI dashboard provides an executive view of customer churn through key performance indicators and business insights.
 
-Contract Type
-Internet Service
-Key Insights
-Customers on month-to-month contracts experienced the highest churn.
-Customers with Fiber Optic internet services recorded higher churn than other service types.
-Customers paying higher monthly charges were more likely to churn.
-Customers with shorter tenure showed a greater tendency to leave.
-Customers using Electronic Check had higher churn than customers using automatic payment methods.
-Business Recommendations
-Encourage customers to adopt long-term contracts through incentives.
-Improve customer onboarding and engagement during the first year of service.
-Review Fiber Optic pricing, service quality, and customer support.
-Introduce loyalty programs for long-term customers.
-Develop targeted retention campaigns for high-risk customer segments.
-Project Deliverables
-Business Analytics Report (PDF)
-Power BI Dashboard (.pbix)
-PowerPoint Presentation (.pptx)
-Dashboard Screenshots
-Repository Structure
-📂 Telco-Customer-Churn-Analysis
-│
-├── 📁 Dashboard
-│   ├── Executive Dashboard.png
-│   ├── EDA Dashboard.png
-│
-├── 📁 Report
-│   ├── Telco Customer Churn Analysis Report.pdf
-│
-├── 📁 Presentation
-│   ├── Telco Customer Churn Analysis Presentation.pptx
-│
-├── 📁 Power BI File
-│   ├── Telco Customer Churn Analysis.pbix
-│
-└── README.md
-Skills Demonstrated
-Data Cleaning
-Business Analytics
-Exploratory Data Analysis (EDA)
-Data Visualization
-Dashboard Design
-KPI Development
-Business Intelligence
-DAX
-Power Query
-Power BI
-Author
+### Dashboard KPIs
 
-Danjuma Zainab
+- Total Customers
+- Churn Customers
+- Retained Customers
+- Churn Rate
+- Average Monthly Charges
+- Average Customer Tenure
 
-Data Analyst | Biology Graduate | AltSchool Africa Data Analytics Student
+### Interactive Filters
 
-Passionate about transforming data into actionable business insights through analytics and visualization.
+- Contract Type
+- Internet Service
+
+---
+
+## 🔍 Key Insights
+
+- Customers on **Month-to-Month contracts** experienced the highest churn.
+- **Fiber Optic** customers recorded the highest churn among internet service types.
+- Customers with **higher monthly charges** were more likely to churn.
+- Customers with **shorter tenure** showed a greater tendency to leave the company.
+- Customers using **Electronic Check** recorded higher churn than customers using automatic payment methods.
+
+---
+
+## 💡 Business Recommendations
+
+- Encourage customers to migrate to long-term contracts through loyalty incentives.
+- Strengthen customer onboarding and engagement during the first year of service.
+- Review Fiber Optic pricing, customer support, and service quality.
+- Introduce customer loyalty and reward programs.
+- Develop targeted retention campaigns for high-risk customer segments.
+
+
+---
+
+## 📷 Project Preview
+
+### Executive Dashboard
+
+> *(Insert your Executive Dashboard screenshot here.)*
+
+### Exploratory Data Analysis Dashboard
+
+> *(Insert your EDA Dashboard screenshot here.)*
+
+---
+
+## 🎯 Skills Demonstrated
+
+- Business Analytics
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Dashboard Design
+- KPI Development
+- Business Intelligence
+- Power Query
+- DAX
+- Power BI
+
+---
+
+## 👩🏽‍💻 Author
+
+**Danjuma Zainab**
+
+Aspiring Data Analyst | Biology Graduate | AltSchool Africa Data Analytics Student
+
+I am passionate about transforming raw data into meaningful insights that support data-driven decision-making and solve real-world business problems.
+
+---
+
+⭐ If you found this project interesting, feel free to explore the repository and share your feedback!
