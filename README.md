@@ -111,19 +111,6 @@ The interactive Power BI dashboard provides an executive view of customer churn 
 - Introduce customer loyalty and reward programs.
 - Develop targeted retention campaigns for high-risk customer segments.
 
-
----
-
-## 📷 Project Preview
-
-### Executive Dashboard
-
-> *(Insert your Executive Dashboard screenshot here.)*
-
-### Exploratory Data Analysis Dashboard
-
-> *(Insert your EDA Dashboard screenshot here.)*
-
 ---
 
 ## 🎯 Skills Demonstrated
