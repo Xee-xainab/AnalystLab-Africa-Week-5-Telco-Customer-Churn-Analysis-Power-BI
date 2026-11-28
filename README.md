@@ -42,74 +42,48 @@ The dataset includes customer demographics, subscription details, billing inform
 - Microsoft Word
 
 ---
+## Data Preparation
 
-## 🧹 Data Cleaning
-
-Data cleaning was performed using **Power Query** to ensure data quality before analysis.
-
-The following steps were completed:
-
-- Verified data types
-- Checked for missing values
-- Replaced the missing value in the **Total Charges** column
-- Checked for duplicate records
-- Converted **Senior Citizen** values from **0/1** to **No/Yes**
-- Prepared the dataset for analysis
+- Checked for duplicates and missing values (no duplicate customers)
+- Found 11 blank `TotalCharges` entries, all new customers with a tenure of 0 months
+- Converted `SeniorCitizen` from 0/1 to No/Yes
+- Grouped `tenure` into 12-month ranges and `MonthlyCharges` into bands ($0-20 to $101+)
+- Calculated churn rate as churned customers divided by total customers
 
 ---
+## Dashboard Overview
 
-## 📈 Exploratory Data Analysis (EDA)
+| Page | Content |
+|------|---------|
+| Executive Overview | KPIs plus churn by contract type, tenure, internet service and monthly charges |
+| EDA | Churn distribution, churn rate by contract type and internet service, and churn by payment method, gender and senior citizens |
+| Insights and Recommendations | Key takeaway, insights and recommendations |
 
-The exploratory analysis focused on identifying customer churn patterns using interactive visualizations.
+## Key Metrics
 
-The analysis explored:
+| Total Customers | Churned | Retained | Churn Rate |
+|:---:|:---:|:---:|:---:|
+| 7,043 | 1,869 | 5,174 | 26.54% |
 
-- Customer Churn Distribution
-- Contract Type
-- Internet Service
-- Payment Method
-- Senior Citizen Status
-- Gender
+## Key Insights
 
----
+- **Contract type:** Month-to-month customers churn at 42.71%, versus 11.27% for one-year and 2.83% for two-year contracts
+- **Internet service:** Fiber optic customers churn at 41.89%, versus 18.96% for DSL and 7.40% for no internet
+- **Tenure:** Customers in their first year (0-12 months) churn at 47.4%, and churn drops as tenure grows
+- **Payment method:** Electronic check users churn at 45.29%, versus 15-19% for other methods
+- **Senior citizens:** Seniors churn at 41.68%, versus 23.61% for non-seniors
+- **Gender:** Females churn at 26.92% and males at 26.16%, so gender is not a churn driver
+- **Monthly charges:** Churn rises from 8.84% ($0-20) to 37.02% ($81-100), then dips to 28.05% at $101+
 
-## 📊 Executive Dashboard
+## Recommendations
 
-The interactive Power BI dashboard provides an executive view of customer churn through key performance indicators and business insights.
-
-### Dashboard KPIs
-
-- Total Customers
-- Churn Customers
-- Retained Customers
-- Churn Rate
-- Average Monthly Charges
-- Average Customer Tenure
-
-### Interactive Filters
-
-- Contract Type
-- Internet Service
-
----
-
-## 🔍 Key Insights
-
-- Customers on **Month-to-Month contracts** experienced the highest churn.
-- **Fiber Optic** customers recorded the highest churn among internet service types.
-- Customers with **higher monthly charges** were more likely to churn.
-- Customers with **shorter tenure** showed a greater tendency to leave the company.
-- Customers using **Electronic Check** recorded higher churn than customers using automatic payment methods.
-
----
-
-## 💡 Business Recommendations
-
-- Encourage customers to migrate to long-term contracts through loyalty incentives.
-- Strengthen customer onboarding and engagement during the first year of service.
-- Review Fiber Optic pricing, customer support, and service quality.
-- Introduce customer loyalty and reward programs.
-- Develop targeted retention campaigns for high-risk customer segments.
+- Offer discounts to move month-to-month customers onto longer contracts
+- Create onboarding and retention offers for first-year customers
+- Review the pricing and service quality of Fiber Optic plans
+- Encourage electronic check users to switch to automatic payment
+- Design support and retention plans for senior citizens
+- Offer loyalty discounts or bundled plans to customers paying $61-100
+- Run proactive retention campaigns for high-risk customers
 
 ---
 
@@ -128,15 +102,19 @@ The interactive Power BI dashboard provides an executive view of customer churn 
 - Power BI
 
 ---
+## Files
+
+- `Telco-Customer-Churn-Dataset.csv`: source dataset
+- `Telco_Customer_Churn.pbix`: Power BI dashboard
+- `Telco_Customer_Churn_Report.pdf`: project report
+--- 
 
 ## 👩🏽‍💻 Author
 
 **Danjuma Zainab**
 
-Aspiring Data Analyst | Biology Graduate | AltSchool Africa Data Analytics Student
+Data Analytics Intern, AnalystLab Africa
 
-I am passionate about transforming raw data into meaningful insights that support data-driven decision-making and solve real-world business problems.
 
----
 
-⭐ If you found this project interesting, feel free to explore the repository and share your feedback!
+
